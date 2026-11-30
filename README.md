@@ -18,7 +18,7 @@ Para ello facilitamos una librería de integración, y mediante las funcionalida
 - [Cierre de lote](Funcionalidades/cierreLote.md).
 - [Devolución](Funcionalidades/Devolucion.md).
 - [Consulta de último cierre de lote](Funcionalidades/consultaCierre.md).
-- [Consulta de última transacción](Funcionalidades\consultaUltTransaccion.md).
+- [Consulta de última transacción](Funcionalidades/consultaUltTransaccion.md).
 - [Consulta de tarjetas](Funcionalidades/consultaTarjetas.md) disponibles para operar.
 - [Consulta de planes](Funcionalidades/consultaPlanes.md) a aplicar por tarjeta.
 
