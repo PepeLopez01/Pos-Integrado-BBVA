@@ -43,6 +43,7 @@
 |          94               |NRO. SEC. DUPLICAD                     |Denegada. Error en mensaje. Envíe nuevamente la transacción incrementando en uno el system trace de la misma.
 |          95               |RE-TRANSMITIENDO                       |Diferencias en la conciliación del cierre, envíe Batch Upload.
 |          96               |ERROR EN SISTEMA – MENSAJE INVALIDO    |Mal funcionamiento del sistema. Solicitar autorización telefónica.
+|          98               |OPERACIÓN REVERSADA                    |La operación fue reversada mediante un mensaje 400. No corresponde a una anulación ni a una devolución.
 |          BB               |COMP NO DISPONILE INTENTE MAS TARDE    |El host responde este codgo cuando la captura de lote no esta disponible. EL terminal podrá seguir operando pero no será posible efectuar el cierre de lote.
 |          XX               |RECHAZADA (codnum)                     |Denegada, cualquier otro código no contemplado en tabla.
 
