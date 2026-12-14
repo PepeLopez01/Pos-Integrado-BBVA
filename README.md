@@ -1,13 +1,13 @@
 # PoS Integrado
 
-PoS Integrado se comunica con la terminal a través de un cable USB conectado directamente a la terminal. Planificada la evolución para conectarse a través de una base y desde esta hasta la terminal a través de bluetooth.
+PoS Integrado se comunica con la terminal mediante una conexión física hacia una base y, desde esta, a través de Bluetooth hacia la terminal
 
 Para ello facilitamos una librería de integración, y mediante las funcionalidades de esta, interactuar con el PoS.
 
 ### Ventajas
 - El sistema de caja se comunica directamente con la terminal, evitando el ingreso manual de datos en la terminal. 
-- La caja tendrá la capacidad de obtener información de las transacciones realizadas por la terminal.
-- La comunicación entre caja y terminal es punto a punto via USB.
+- La caja cuenta con la capacidad de obtener información de las transacciones realizadas por la terminal.
+- La comunicación entre caja y terminal se realiza a través de una base conectada que enlaza con la terminal vía Bluetooth.
 
 ### Funcionalidades
 - [Manejo de puertos](Funcionalidades/Puertos.md)
